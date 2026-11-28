@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "file": "DocSorter-update-1.2.1.b64",
-  "sha256": "bb2c56c4cec48c95047da9256dd792c6646d2e2bb88dccb334fdcd2bca32787f",
-  "notes": "Листы в окне просмотра — в цвете, как в оригинале",
-  "signature": "GwTUUucsH9sCVGJpdSmwdLLXIKAi7/WJB6nTh+wpRN3OD8pclxWDwwySXrPP7YJ5LN2lPJoAjCxn5UEoX8a3AQ=="
+  "version": "1.2.2",
+  "file": "DocSorter-update-1.2.2.b64",
+  "sha256": "ca547d7dffc0d49a30b5a75f7ee2ce79ba64859d35895e62d4cef5bab198dc4c",
+  "notes": "Исправлено: после обновления программа могла не открываться",
+  "signature": "V6fUGe1WT1eIG3EvGnN99qJJOSFxzEzqJy/OStCUYKVKtTR+YNZpBu3tTbr4Hy3HmS2jLAK7LYdwmTijNIDtCg=="
 }
