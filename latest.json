@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "file": "DocSorter-update-1.0.2.b64",
-  "sha256": "46b77937e7d6413f72c7553d96cf343cd681218be720d8b2231a28542aa7c4f1",
-  "notes": "ИИ включается режимом «ИИ»; ключ вводится в окошке; ИИ может назвать документы, не меняя ваших границ; границы документов в левой панели; листы слева в одну колонку; «Установка» скрыта после установки",
-  "signature": "FCOEz193xPspowI5O60iBJDvLW1/Aq3OXtLDk9SZzwVj3aHlp7yHZtQ7LeO8PEF4UoLA7qOwg/HrNjMP1qClBA=="
+  "version": "1.0.3",
+  "file": "DocSorter-update-1.0.3.b64",
+  "sha256": "c64e35145eb42f29205bb13aca2724a6c6ff4777afa087e33df683c3d30932ec",
+  "notes": "Обновления: проверка быстрее и не зависает, ход установки виден в «Обновлениях», окно само переподключается после перезапуска",
+  "signature": "28tacLtb2918Rqhs5IiBlEBgKXlDc8ps9Tcd6X86TFbl8hbOcZBJcglzqcwiEMkc966r/mekXnZQ/p44zEBUAA=="
 }
