@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "file": "DocSorter-update-1.0.3.b64",
-  "sha256": "c64e35145eb42f29205bb13aca2724a6c6ff4777afa087e33df683c3d30932ec",
-  "notes": "Обновления: проверка быстрее и не зависает, ход установки виден в «Обновлениях», окно само переподключается после перезапуска",
-  "signature": "28tacLtb2918Rqhs5IiBlEBgKXlDc8ps9Tcd6X86TFbl8hbOcZBJcglzqcwiEMkc966r/mekXnZQ/p44zEBUAA=="
+  "version": "1.0.4",
+  "file": "DocSorter-update-1.0.4.b64",
+  "sha256": "d436855cedec3edd95c9196b35404648af9265616679679ef3096efb3430cc9e",
+  "notes": "Исправлено: после обновления окно больше не перезапускается по кругу",
+  "signature": "qAYQP8mTZ/bEAdBChgLwjAC5A3uFABj9SrgHFmObnhx1CwvMkQkaFcHjL2wtY1B7Y3ybwwVyuwTzbEc0lEWxBw=="
 }
