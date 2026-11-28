@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "file": "DocSorter-update-1.0.8.b64",
-  "sha256": "3c4a0a8faf9758a304434f451a6df8cc79be8cb2e2ded880bd0214480d24d68f",
-  "notes": "ИИ лучше понимает пакеты АВР/КС-2/КС-3 и письма; учится на ваших исправлениях имён; свои указания для ИИ",
-  "signature": "9mxOj4GHjmjoNHoZDZ0q+0gLKMdkQs5oD4nIm/I7upzRin9cqEsJrLsk0WN+DuI6HpxWrzwy4MemHHHHPfH2AQ=="
+  "version": "1.0.9",
+  "file": "DocSorter-update-1.0.9.b64",
+  "sha256": "70fb465989e35a37f298b699f5aeb550773c0de05334e586b63df663594bc154",
+  "notes": "Листы на экране в реальном масштабе: альбомный A4 шире книжного, A3 больше A4; смена формата сразу меняет размер",
+  "signature": "sM2aUibBlyqYiUcKGXaW4m/Do1lv1jXSkEJSRSH4UW2Sv74fA+w/2GaewsM34dV/XMyJCz1O/hvoKyCnQ34ZAQ=="
 }
