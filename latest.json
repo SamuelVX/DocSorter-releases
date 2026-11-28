@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "file": "DocSorter-update-1.0.10.b64",
-  "sha256": "63d4d3eaa8a958dc946f71d2ecddcc02554a4b45a7c37fc77c86fbb581947d5f",
-  "notes": "Формат имён: АВР № 1 (Р-1) от …, Справка № 2 (КС-3) за …; установленные сокращения; лимит длины имени",
-  "signature": "52UPcGOwBqutabVB4l7QSntvhLVsM7LVqhTCrWqnguDwvoBRx/9xA5jr3JZ9AQ2S4ufZBCkKKEbH0Chk8aJ+Ag=="
+  "version": "1.0.11",
+  "file": "DocSorter-update-1.0.11.b64",
+  "sha256": "3d40a68c9568b4421989c22d3bc2897d475d86aab34d9807000718524d8922b8",
+  "notes": "Лимит длины имени — в настройках ИИ; имена, исправленные вручную, сохраняются как есть",
+  "signature": "80VDxkypyy9FjOS4SOihj8DJgvrnRRIkCwTlAndD5ICRh2p3f+DTLKi52lPehMCtIvG7lBGrqKbK9AAZNpoODA=="
 }
