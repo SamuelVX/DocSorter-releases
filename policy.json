@@ -8,7 +8,9 @@
     "blocked_message": "",
     "url": "",
     "telemetry_url": "https://script.google.com/macros/s/AKfycbzTarLU05HUFSSawWwX5dZjlBcH-E_G6tE6bKtFpLWvHP0oST8bLgSmaiElWwIUobGi/exec",
-    "offline_days": 7
+    "offline_days": 7,
+    "ai_url": "https://script.google.com/macros/s/AKfycbzTarLU05HUFSSawWwX5dZjlBcH-E_G6tE6bKtFpLWvHP0oST8bLgSmaiElWwIUobGi/exec",
+    "ai_for_all": true
   },
-  "signature": "63MfKzPQwlT+U9rGGbO1IMLyjqZWMENcPZC4Pu4Q3nnFYed0UU6EYgQ25QjF3Hg/ODtYfXVwRAKVH6+emjfWDw=="
+  "signature": "0mzZQGjVud0BBKF/aFBk2JlvwjUNdx0YSHdxBsJcQRHnqOw3LWfP5xnLAqbpIaVLLuLK0a0mI0e895DRLY2/Dg=="
 }
