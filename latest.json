@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "file": "DocSorter-update-1.0.6.b64",
-  "sha256": "826ffee8bfdab51d9a40e3e86fa4f216d9d3dc54ff7a01b640db2c8f5217b83c",
-  "notes": "ИИ распознаёт листы без сохранённого текста; гарантийные письма и письма",
-  "signature": "PCgZDoGGklMjEFHAMTG4Oo9khz+VR4Wcamk9fP4GkS71DUEiNGg8GW05B7SqQy4PjfYVVu5+eBSvoW7hMci9CQ=="
+  "version": "1.0.7",
+  "file": "DocSorter-update-1.0.7.b64",
+  "sha256": "b9b270e7480f6e641d9023f07c5a7c7930f03a9aabb0b8f260d491a98f1c72b5",
+  "notes": "Письма с редким текстом больше не считаются пустыми; кнопки «Разобрать на документы» и «Назвать»; выбор папки сохранения и подтверждение перед сохранением",
+  "signature": "KnosKEBY2Ay64y/qIjawzJCumyNupx96xHf4/2/+hkzogRjerAqfK+obqg++8E5IVOn1Dyfse9OyJtzYbLMvBw=="
 }
