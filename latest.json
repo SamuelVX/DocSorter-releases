@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "file": "DocSorter-update-1.0.5.b64",
-  "sha256": "ec7ffaced028967667fee166f93ccfc3864787dc95a86890c1804a4c192d890d",
-  "notes": "При повторном открытии DocSorter macOS больше не пишет «программа больше не открыта»",
-  "signature": "AXAPu0T2S4En74sH19/Cd29nvu14kYqFuY/3fkdVLeEbaINwO+MWe2yPZI0i+BNsUm8OeQnEW0Z9E1FhWLBcBA=="
+  "version": "1.0.6",
+  "file": "DocSorter-update-1.0.6.b64",
+  "sha256": "826ffee8bfdab51d9a40e3e86fa4f216d9d3dc54ff7a01b640db2c8f5217b83c",
+  "notes": "ИИ распознаёт листы без сохранённого текста; гарантийные письма и письма",
+  "signature": "PCgZDoGGklMjEFHAMTG4Oo9khz+VR4Wcamk9fP4GkS71DUEiNGg8GW05B7SqQy4PjfYVVu5+eBSvoW7hMci9CQ=="
 }
