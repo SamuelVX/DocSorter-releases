@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "file": "DocSorter-update-1.0.1.b64",
-  "sha256": "814d32a51680138eb9357d7cfbb57a52e34a5851b15d737a57b9a2e9a2259d42",
-  "notes": "Первая версия в репозитории обновлений",
-  "signature": "ZdBI1WVtS5iMI8WUZ/iyHDBL6jIrmk07vpMxyDoncRNVkTRP85fbdNLUrcub/LUV2gyRWj6EHEmH8rAYOOrOCQ=="
+  "version": "1.0.2",
+  "file": "DocSorter-update-1.0.2.b64",
+  "sha256": "46b77937e7d6413f72c7553d96cf343cd681218be720d8b2231a28542aa7c4f1",
+  "notes": "ИИ включается режимом «ИИ»; ключ вводится в окошке; ИИ может назвать документы, не меняя ваших границ; границы документов в левой панели; листы слева в одну колонку; «Установка» скрыта после установки",
+  "signature": "FCOEz193xPspowI5O60iBJDvLW1/Aq3OXtLDk9SZzwVj3aHlp7yHZtQ7LeO8PEF4UoLA7qOwg/HrNjMP1qClBA=="
 }
