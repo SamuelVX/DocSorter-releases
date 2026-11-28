@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "file": "DocSorter-update-1.2.0.b64",
-  "sha256": "8a9009ca5051a117fac1de54644152a624f27b17788deaf54b8b3894d0f88073",
-  "notes": "Регистрация бета-тестеров, учёт использования, управление доступом автором",
-  "signature": "NhSfEDjjSz1rNZq5gMioMEY2kJ2Dt2C/VxLEF4Py8Ly/XK/Xph52tCsmwbMlJU1YUkgejTQ+YBTHWmM6maYCBg=="
+  "version": "1.2.1",
+  "file": "DocSorter-update-1.2.1.b64",
+  "sha256": "bb2c56c4cec48c95047da9256dd792c6646d2e2bb88dccb334fdcd2bca32787f",
+  "notes": "Листы в окне просмотра — в цвете, как в оригинале",
+  "signature": "GwTUUucsH9sCVGJpdSmwdLLXIKAi7/WJB6nTh+wpRN3OD8pclxWDwwySXrPP7YJ5LN2lPJoAjCxn5UEoX8a3AQ=="
 }
