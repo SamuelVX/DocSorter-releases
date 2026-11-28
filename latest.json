@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "file": "DocSorter-update-1.2.2.b64",
-  "sha256": "ca547d7dffc0d49a30b5a75f7ee2ce79ba64859d35895e62d4cef5bab198dc4c",
-  "notes": "Исправлено: после обновления программа могла не открываться",
-  "signature": "V6fUGe1WT1eIG3EvGnN99qJJOSFxzEzqJy/OStCUYKVKtTR+YNZpBu3tTbr4Hy3HmS2jLAK7LYdwmTijNIDtCg=="
+  "version": "1.2.3",
+  "file": "DocSorter-update-1.2.3.b64",
+  "sha256": "60f1f602807acb49ecad01fd13321662d5566cdab6446967e2cacf24ce6f225b",
+  "notes": "ИИ от автора программы для бета-тестеров — свой ключ не нужен",
+  "signature": "fh2wmYh9RSPOmSD2L+qYlsHuutP01C9MHrO1W8dKOCBVXsZ5yrJmTBwuVVQQn0iXBs/Q8tAGG9/v2MS5UVPKAw=="
 }
