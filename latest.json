@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "file": "DocSorter-update-1.0.4.b64",
-  "sha256": "d436855cedec3edd95c9196b35404648af9265616679679ef3096efb3430cc9e",
-  "notes": "Исправлено: после обновления окно больше не перезапускается по кругу",
-  "signature": "qAYQP8mTZ/bEAdBChgLwjAC5A3uFABj9SrgHFmObnhx1CwvMkQkaFcHjL2wtY1B7Y3ybwwVyuwTzbEc0lEWxBw=="
+  "version": "1.0.5",
+  "file": "DocSorter-update-1.0.5.b64",
+  "sha256": "ec7ffaced028967667fee166f93ccfc3864787dc95a86890c1804a4c192d890d",
+  "notes": "При повторном открытии DocSorter macOS больше не пишет «программа больше не открыта»",
+  "signature": "AXAPu0T2S4En74sH19/Cd29nvu14kYqFuY/3fkdVLeEbaINwO+MWe2yPZI0i+BNsUm8OeQnEW0Z9E1FhWLBcBA=="
 }
