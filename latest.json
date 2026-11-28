@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "file": "DocSorter-update-1.1.0.b64",
-  "sha256": "654437a36a9f6108e933bba2d73fdf6e46a4290ea17d06e232c4c6acaf5f81d2",
-  "notes": "DocSorter 1.1: ИИ разбирает пакеты АВР/КС-2/КС-3 и письма, учится на правках; формат имён «АВР № 1 (Р-1) от …» с лимитом длины; листы в реальном масштабе; выбор папки сохранения",
-  "signature": "auLejYejsaH9vEGrS4exbbemc2bkAR2+lwAVZGk6FIqpuaGHw5h6hIXAdUFGykcHHJ2Oe13Kbjh/JjhQ3ZX0AQ=="
+  "version": "1.1.1",
+  "file": "DocSorter-update-1.1.1.b64",
+  "sha256": "71eb4e69c89d2bc97b26d17449674a36f3d8f55cc4ab013732d77850467820b7",
+  "notes": "macOS: больше нет сообщения «программа больше не открыта» при повторном открытии",
+  "signature": "zzxGlzYFOibML61mLF5OxlQT5KcM9dM2GYN3sP5kMdUYUnuLgCr/6zqnMTs0ibLSKtrRaFpruyChn0bQ9QrpDg=="
 }
