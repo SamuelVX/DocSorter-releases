@@ -1,0 +1,14 @@
+{
+  "policy": {
+    "desktop_enabled": true,
+    "blocked": [],
+    "min_version": "",
+    "message": "",
+    "show_message": false,
+    "blocked_message": "",
+    "url": "",
+    "telemetry_url": "",
+    "offline_days": 7
+  },
+  "signature": "Wve3nd14sor+kGr2JUKNVtawT8dpKkr0tNWlDx1RLbryvhDlcHDYxCEIp6JeJY8wRKoxn3sPcF4dg4Qdy7dHCQ=="
+}

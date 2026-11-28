@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "file": "DocSorter-update-1.1.1.b64",
-  "sha256": "71eb4e69c89d2bc97b26d17449674a36f3d8f55cc4ab013732d77850467820b7",
-  "notes": "macOS: больше нет сообщения «программа больше не открыта» при повторном открытии",
-  "signature": "zzxGlzYFOibML61mLF5OxlQT5KcM9dM2GYN3sP5kMdUYUnuLgCr/6zqnMTs0ibLSKtrRaFpruyChn0bQ9QrpDg=="
+  "version": "1.2.0",
+  "file": "DocSorter-update-1.2.0.b64",
+  "sha256": "8a9009ca5051a117fac1de54644152a624f27b17788deaf54b8b3894d0f88073",
+  "notes": "Регистрация бета-тестеров, учёт использования, управление доступом автором",
+  "signature": "NhSfEDjjSz1rNZq5gMioMEY2kJ2Dt2C/VxLEF4Py8Ly/XK/Xph52tCsmwbMlJU1YUkgejTQ+YBTHWmM6maYCBg=="
 }
