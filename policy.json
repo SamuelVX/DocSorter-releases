@@ -7,8 +7,8 @@
     "show_message": false,
     "blocked_message": "",
     "url": "",
-    "telemetry_url": "",
+    "telemetry_url": "https://script.google.com/macros/s/AKfycbzTarLU05HUFSSawWwX5dZjlBcH-E_G6tE6bKtFpLWvHP0oST8bLgSmaiElWwIUobGi/exec",
     "offline_days": 7
   },
-  "signature": "Wve3nd14sor+kGr2JUKNVtawT8dpKkr0tNWlDx1RLbryvhDlcHDYxCEIp6JeJY8wRKoxn3sPcF4dg4Qdy7dHCQ=="
+  "signature": "63MfKzPQwlT+U9rGGbO1IMLyjqZWMENcPZC4Pu4Q3nnFYed0UU6EYgQ25QjF3Hg/ODtYfXVwRAKVH6+emjfWDw=="
 }
