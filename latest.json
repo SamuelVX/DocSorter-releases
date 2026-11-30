@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "file": "DocSorter-update-1.2.3.b64",
-  "sha256": "60f1f602807acb49ecad01fd13321662d5566cdab6446967e2cacf24ce6f225b",
-  "notes": "ИИ от автора программы для бета-тестеров — свой ключ не нужен",
-  "signature": "fh2wmYh9RSPOmSD2L+qYlsHuutP01C9MHrO1W8dKOCBVXsZ5yrJmTBwuVVQQn0iXBs/Q8tAGG9/v2MS5UVPKAw=="
+  "version": "1.2.4",
+  "file": "DocSorter-update-1.2.4.b64",
+  "sha256": "d27d063b412f890910bfcbf1213133e66ebc022319b788acf5bf5336004393bf",
+  "notes": "ИИ разбирает длинные файлы частями (ИТД на 40+ листов); причина ошибки ИИ видна в заметке",
+  "signature": "PdvM1pz7fxzBYwvav8QtnwaqT66pEBkvQaDAKnDSxVgvXDwZx7qcLUPWyhGpkRiPPDF6M8tAUeLg0BpL2yGgDQ=="
 }
